@@ -43,8 +43,8 @@ I'm not a programmer, I just edited the code to make it work for my application.
 2. Edit block, change Mode to HTML, toggle the Display Source Code to off, and paste in your edited code.
 >![Screen Shot 2023-01-08 at 9 31 15 PM](https://user-images.githubusercontent.com/21326328/211236908-9a1c6815-8317-43ea-b3b5-553ff75e6b80.png)
 
-
-Step 4 - You're done!
+***
+# Step 4 - You're done!
 You should have something like this after you save your page.
 >![Screen Shot 2023-01-08 at 8 16 47 PM](https://user-images.githubusercontent.com/21326328/211236922-a13cbd40-911e-480b-83b7-66fe206c9219.png)
 
